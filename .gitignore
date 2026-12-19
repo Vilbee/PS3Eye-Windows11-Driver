@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+*.obj
+*.o
+*.res
+*.exe
+*.dll
+*.zip
+*.log
+
+# Local dev helper scripts
+install.ps1
+update.ps1
+uninstall.ps1
+
+# IDE / OS junk
+.vs/
+.vscode/
+Thumbs.db
+.DS_Store
