@@ -18,17 +18,13 @@ Uses Microsoft's built-in WinUSB driver and Windows 11 Media Foundation, so it w
 - On-demand: powers on only when an app opens the camera, shuts off immediately on close
 - `640×480` @ 30 / 40 / 50 / 60 / 75 FPS
 - `320×240` @ 30 / 60 / 75 / 90 / 100 / 125 / 150 / 187 FPS
-- 8-bit RAW Bayer USB streaming (~23 MB/s at 640×480 75 FPS)
-- Compatible with Memory Integrity / Core Isolation and anti-cheats
-- Preserves the built-in 4-mic array
-- Settings window for resolution, FPS, exposure, gain, white balance, and flip
 
 ## Download
 
 Available on the [Releases](../../releases) page (requires 64-bit Windows 11, Build 22000+):
 
 - **`PS3EyeCamera-Setup.exe`** — Standard installer.
-- **`PS3EyeCamera-Portable.zip`** — Zero-trace portable build (active while open/minimized, cleans up on exit).
+- **`PS3EyeCamera-Portable.zip`** — Portable build.
 - **`PS3Eye-DriverCleaner.exe`** — Optional tool to remove old CL-Eye, Zadig (`libusb-win32`/`libusbK`), or PSCam4Win drivers for the PS3 Eye ([script source](tools/Clean-OldPS3EyeDrivers.ps1)).
 
 ## Usage
